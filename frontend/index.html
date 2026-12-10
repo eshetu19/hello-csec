@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>student profile</title>
+</head>
+<body>
+    <Header class="header" style="display: flex; ">
+        <img src="./assets/image.jpg" alt="logo-image" style="width: 80px; height: 80px; border-radius: 50px;">
+        <h1 style="padding-left: 30px; color: navy;">my profile</h1>
+        <nav class="nav" style="display: flex; gap: 100px; justify-content: center; align-items: center; padding-left: 200px;">
+            <li style="list-style: none; font-size: 20px;"><a href="" style="text-decoration: none;">Home</a></li>
+            <li style="list-style: none; font-size: 20px"><a href=""style="text-decoration: none;">Projects</a></li>
+            <li style="list-style: none; font-size: 20px"><a href=""style="text-decoration: none;">Contact</a></li>
+            <li style="list-style: none; font-size: 20px"><a href=""style="text-decoration: none;">About</a></li>
+        </nav>
+    </Header>
+    <main>
+        <section class="home" style="display: flex;">
+            <div class="description">
+            <h1 class="title" style="font-weight: 500; color: rgb(26, 31, 31);">Hello I am Eshetu Tsegaye ,<br> <span style="color: rgb(108, 244, 210);">Software Engineer</span> </h1>
+            <p class="para">
+                I am Eshetu Tsegaye , third year software engineering student at ASTU <br>
+                I am working on fullstack development and AI engineering I currently  <br> learning
+                a fullstack development in CSEC ASTU web dev bootcamp I  <br> work as a frontend 
+                backend and database developer and Agentic AI 
+            </p>
+            <button class="cta" style="padding: 10px 25px ; background: navy; color: white; border-radius: 15px; cursor: pointer;">Contact Me</button>
+            </div>
+            
+            <div class="profile" style=" padding-left: 250px;">
+                <img src="./assets/OIP (13).webp" alt="Profile-image" style="width: 150; height: 150; border-radius: 100px; ">
+            </div>
+            
+        </section>
+        <section class="projects">
+            <h1 style="text-align: center;">My projects</h1>
+            <table style="width: 100%; ">
+                <thead>
+                    <tr>
+                        <th scope="col" style="padding: 12px 16px; border-bottom: 1px solid black;">Project title</th>
+                        <th scope="col" style="padding: 12px 16px; border-bottom: 1px solid black;">Description</th>
+                        <th scope="col" style="padding: 12px 16px; border-bottom: 1px solid black;" >Tools</th>
+                        <th scope="col" style="padding: 12px 16px; border-bottom: 1px solid black;">Project links</th>
+                
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 12px 16px;border-bottom: 1px solid black; ">Smart Expense tracker</td>
+                        
+                        <td style="padding: 12px 16px;border-bottom: 1px solid black;">A web app that helps to track your expense</td>
+                        <td style="padding: 12px 16px;border-bottom: 1px solid black;">React , Express, Mongo DB</td>
+                        <td style="padding: 12px 16px;border-bottom: 1px solid black;"><a href="">see project</a></td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 12px 16px;border-bottom: 1px solid black;">Prisoner Management System</td>
+                        <td style="padding: 12px 16px;border-bottom: 1px solid black;">A web app for prisions to manage priosoners information</td>
+                        <td style="padding: 12px 16px;border-bottom: 1px solid black;">HTM CSS JS , Express, MYSQL</td>
+                        <td style="padding: 12px 16px;border-bottom: 1px solid black;"><a href="">see project</a></td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 12px 16px;border-bottom: 1px solid black;">ASTU Digital Lost and Found system</td>
+                        <td style="padding: 12px 16px;border-bottom: 1px solid black;">A web app that helps students to post a found or lost item </td>
+                        <td style="padding: 12px 16px;border-bottom: 1px solid black;"> HTM CSS JS,</td>
+                        <td style="padding: 12px 16px;border-bottom: 1px solid black;"><a href="">see project</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section class="contact">
+            <h1 style="text-align: center;">Contact Form</h1>
+            <form action="/contact" method="post" style=" max-width: 480px ; margin: 0 auto; padding: 24px; border: 1px solid; border-radius: 8px; display: flex; flex-direction: column;gap: 16px; background-color: white;">
+                <div style="display: flex; flex-direction: column; gap: 6px;">
+                    <label for="name" style="font-size: 14px; font-weight: 600; color: #334155;">Full Name</label>
+                    <input type="text" required maxlength="2" maxlength="50" style="width: 100%; padding: 10px 12px; border: 1px solid ; border-radius: 6px; font-size: 14px ; box-sizing: border-box;"><br>
+                
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 6px;">
+                    <label for="email" style="font-size: 14px; font-weight: 600; color: #334155;">Email</label>
+                <input type="email" required name="email" style="width: 100%; padding: 10px 12px; border: 1px solid ; border-radius: 6px; font-size: 14px ; box-sizing: border-box;" ><br>
+               
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 6px;">
+                    <label for="message" style="font-size: 14px; font-weight: 600; color: #334155;">Your message</label>
+                <textarea name="message" id="msg" placeholder="write your message" style="width: 100%; padding: 10px 12px; border: 1px solid ; border-radius: 6px; font-size: 14px ; box-sizing: border-box;"></textarea><br>
+                
+                </div>
+                
+                 <button type="submit" style="padding: 12px 16px; background-color: navy; color: white; border: none; border-radius: 8px; font-size: 15px; font-weight: 600; cursor: pointer;">Submit</button>
+
+            </form>
+        </section>
+        <section class="about">
+            <div class="bacground">
+                <h1 style="text-align: center;">Bacground</h1>
+                <p>I am a third year SWE student at ASTU I satarted coding when I was first year student , currently I am learning fullstack development and AI engineering
+            </p>
+                </div>
+            <div class="sklls"> 
+                <h1 style="text-align: center;">My skills</h1>
+              <p style="padding-left: 500px;">Front end : HTML CSS Javascript</p>  
+               <p style="padding-left: 500px;">Backend : Express js , FastAPI</p> 
+               <p style="padding-left: 500px;"> AI : RAG and Agentic AI</p>
+            </div>
+            <div class="experience">
+                <h1 style="text-align: center;">Experience</h1>
+              <p>1+ year of experience by working on personal projects and collaborative academic projects
+                </p>   
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
