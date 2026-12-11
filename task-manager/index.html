@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Flow</title>
+</head>
+<body>
+    <header class="header">
+        <h1 class="app-name">Task Flow</h1>
+        <div class="logo">
+            <img src="./assets/images/taskflow-logo.jpg" alt="">
+        </div>
+        <nav class="nav">
+            <ul>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#tasks">My Tasks</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="main-content">
+        <section class="dashboard" id="dashboard">
+            <h1 class="title">Dashboard Overview</h1>
+            <li>Total Tasks: 15</li>
+            <li>Completed Tasks: 7</li>
+            <li>Pending Tasks: 5</li>
+            <li>Overdue Tasks: 3</li>
+
+        </section>
+        <section class="task-form" id="t-form">
+            <h1 class="title">Create New Task</h1>
+            <form action="/create-task" method="post" class="task-creation-form" >
+                <label for="title">Task title</label>
+                <input type="text"><br>
+                <label for="">Description</label>
+                <textarea name="" id=""></textarea><br>
+                <label for="">Due date</label>
+                <input type="date" name="" id=""><br>
+                <label for="">Priority</label>
+                <select name="" id="">
+                    <option value="">High</option>
+                    <option value="">Medium</option>
+                    <option value="">Low</option>
+                </select><br>
+                <label for="">Category</label>
+                <select name="" id="">
+                    <option value="">Work</option>
+                    <option value="">Education</option>
+                    <option value="">Personal </option>
+                    <option value="">Health</option>
+                    <option value="">Other</option>
+                </select><br>
+                <label for="">Status</label>
+                <select name="" id="">
+                    <option value="">Completed</option>
+                    <option value="">Pending</option>
+                    <option value="">In Progress</option>
+                </select><br>
+                <label for="">Reminder</label>
+                <input type="checkbox" name="" id=""><br>
+                <button type="submit">Create Task</button>
+            </form>
+        </section>
+        <section class="task-list" id="tasks">
+            <h1 class="title">Tasks</h1>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Title</th>
+                        <th>Description</th>
+                        <th>Due date</th>
+                        <th>Priority</th>
+                        <th>Category</th>
+                        <th> Status.</th>
+                        <th>Completed</th>
+                        <td colspan="2">Actions</td>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Rading Book</td>
+                        <td>Reading 15 pages of  System design fundamentals</td>
+                        <td>11/12/2026</td>
+                        <td>Low</td>
+                        <td>Personal</td>
+                        <td>Pending</td>
+                        <td><input type="checkbox"></td>
+                        
+                        <td>
+                          <button> Edit +</button> 
+                          <button>Delete</button>
+                        </td>
+                        
+                    </tr>
+                    <tr>
+                        <td>Learning CSS</td>
+                        <td>Box model Layout and responsive design</td>
+                        <td>11/12/2026</td>
+                        <td>High</td>
+                        <td>Education</td>
+                        <td>In progress</td>
+                        <td><input type="checkbox"></td>
+                        
+                        <td>
+                          <button class="edit-btn"> Edit +</button> 
+                          <button class="delete-btn">Delete</button>
+                        </td>
+                        
+                    </tr>
+                    <tr>
+                        <td>Attending Class</td>
+                        <td>SRE class </td>
+                        <td>11/12/2026</td>
+                        <td>High</td>
+                        <td>Educational</td>
+                        <td>Completed</td>
+                        <td><input type="checkbox"></td>
+                        
+                        <td>
+                          <button  class="edit-btn"> Edit +</button> 
+                          <button class="delete-btn">Delete</button>
+                        </td>
+                        
+                    </tr>
+                    <tr>
+                        <td>Morning Exercise</td>
+                        <td>Go to GYM </td>
+                        <td>11/12/2026</td>
+                        <td>Medium</td>
+                        <td>Health</td>
+                        <td>Pending</td>
+                        <td><input type="checkbox"></td>
+                        
+                        <td>
+                          <button  class="edit-btn"> Edit +</button> 
+                          <button class="delete-btn">Delete</button>
+                        </td>
+                        
+                    </tr>
+                    <tr>
+                        <td>Task-manager project</td>
+                        <td>Working on task manager application Frontend</td>
+                        <td>11/12/2026</td>
+                        <td>High</td>
+                        <td>Work</td>
+                        <td>completed</td>
+                        <td><input type="checkbox"></td>
+                        
+                        <td>
+                          <button  class="edit-btn"> Edit +</button> 
+                          <button class="delete-btn">Delete</button>
+                        </td>
+                        
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section class="task-category" id="categories">
+            <h1 class="title">Task Categories</h1>
+            <ul>
+                <li>
+                    <article>
+                        <h3>Personal</h3>
+                        <p>Daily activities and personal responsibilities.</p>
+                        <p>Example: Washing clothes , Reading book</p>
+                    </article>
+                </li>
+                <li>
+                    <article>
+                        <h3>Education </h3>
+                        <p>Assignments, studying, and academic activities.</p>
+                       <p>Example: doing my probability assignment, study Advanced programming</p>
+                    </article>
+                </li>
+                <li>
+                    <article>
+                        <h3>Work</h3>
+                        <p>Professional tasks and work-related responsibilities.</p>
+                        <p>Example: Reviewing PR, Merging PR</p>
+                    </article>
+                </li>
+                <li>
+                    <article>
+                        <h3>Health</h3>
+                        <p>Exercise, fitness, and health-related activities</p>
+                        <p>Example: Playing football,doing 50 push ups</p>
+                    </article>
+                </li>
+                <li>
+                    <article>
+                        <h3>Other</h3>
+                        <p>Activities such as spending time with family , Spritual activities</p>
+                        <p>Example: going to church, visiting my family</p>
+                    </article>
+                </li>
+            </ul>
+        </section>
+        <section class="search-filter" id="search-filter">
+            <h1 class="title">search and filter tasks</h1>
+            <form action="" method="get" class="search-filter-form">
+                <input type="search" name="search" id="search" placeholder="search tasks">
+                <select name="category" id="category">
+                    <option value="">Category</option>
+                    <option value="work">Work</option>
+                    <option value="education">Education</option>
+                    <option value="personal">Personal</option>
+                    <option value="health">Health</option>
+                    <option value="other">Other</option>
+                </select>
+                <select name="filter" id="filter">
+                    <option value="filter">filter</option>
+                    <option value="completed">Completed</option>
+                    <option value="pending">Pending</option>
+                    <option value="in-progress">In Progress</option>
+
+                </select>
+                <button type="submit" class="search-btn">Search Task</button>
+            </form>
+        </section>
+        <footer>
+            <p>Task Flow</p>
+            <p>&copy; 2026 Task flow All rights reserved </p>
+            <p>Developed By Eshetu Tsegaye</p>
+            <p>
+                Contact :
+                <a href="">eshetutsegaye124@gmail.com</a>
+            </p>
+            
+        </footer>
+    </main>
+    
+</body>
+</html>
