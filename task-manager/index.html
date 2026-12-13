@@ -4,13 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Task Flow</title>
+    <link rel="stylesheet" href="./styles/style.css">
 </head>
 <body>
     <header class="header">
-        <h1 class="app-name">Task Flow</h1>
+        
         <div class="logo">
             <img src="./assets/images/taskflow-logo.jpg" alt="">
         </div>
+        <h1 class="app-name">Task Flow</h1>
         <nav class="nav">
             <ul>
                 <li><a href="#dashboard">Dashboard</a></li>
@@ -31,38 +33,59 @@
         </section>
         <section class="task-form" id="t-form">
             <h1 class="title">Create New Task</h1>
-            <form action="/create-task" method="post" class="task-creation-form" >
-                <label for="title">Task title</label>
-                <input type="text"><br>
-                <label for="">Description</label>
-                <textarea name="" id=""></textarea><br>
-                <label for="">Due date</label>
-                <input type="date" name="" id=""><br>
-                <label for="">Priority</label>
-                <select name="" id="">
-                    <option value="priority">Priority</option>
-                    <option value="high">High</option>
-                    <option value="medium">Medium</option>
-                    <option value="low">Low</option>
-                </select><br>
-                <label for="">Category</label>
-                <select name="" id="">
-                    <option value="category">Category</option>
-                    <option value="work">Work</option>
-                    <option value="education">Education</option>
-                    <option value="personal">Personal</option>
-                    <option value="health">Health</option>
-                    <option value="other">Other</option>
-                </select><br>
-                <label for="">Status</label>
-                <select name="" id="">
-                    <option value="status">Status</option>
-                    <option value="completed">Completed</option>
-                    <option value="pending">Pending</option>
-                    <option value="in-progress">In Progress</option>
-                </select><br>
-                <label for="">Reminder</label>
-                <input type="checkbox" name="" id=""><br>
+            <form action="/create-task" method="post" class="task-creation-form">
+                <div class="form-group">
+                    <label for="title">Task title</label>
+                    <input type="text" id="title">
+                </div>
+
+                <div class="form-group">
+                    <label for="description">Description</label>
+                    <textarea name="" id="description"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="due-date">Due date</label>
+                    <input type="date" name="" id="due-date">
+                </div>
+
+                <div class="form-group">
+                    <label for="priority">Priority</label>
+                    <select name="" id="priority">
+                        <option value="priority">Priority</option>
+                        <option value="high">High</option>
+                        <option value="medium">Medium</option>
+                        <option value="low">Low</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="category">Category</label>
+                    <select name="" id="category">
+                        <option value="category">Category</option>
+                        <option value="work">Work</option>
+                        <option value="education">Education</option>
+                        <option value="personal">Personal</option>
+                        <option value="health">Health</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="status">Status</label>
+                    <select name="" id="status">
+                        <option value="status">Status</option>
+                        <option value="completed">Completed</option>
+                        <option value="pending">Pending</option>
+                        <option value="in-progress">In Progress</option>
+                    </select>
+                </div>
+
+                <div class="form-group reminder-group">
+                    <label for="reminder">Reminder</label>
+                    <input type="checkbox" name="" id="reminder">
+                </div>
+
                 <button type="submit">Create Task</button>
             </form>
         </section>
@@ -90,12 +113,12 @@
                         <td>Personal</td>
                         <td>Pending</td>
                         <td><input type="checkbox"></td>
-                        
+
                         <td>
-                          <button> Edit +</button> 
+                          <button> Edit +</button>
                           <button>Delete</button>
                         </td>
-                        
+
                     </tr>
                     <tr>
                         <td>Learning CSS</td>
@@ -105,12 +128,12 @@
                         <td>Education</td>
                         <td>In progress</td>
                         <td><input type="checkbox"></td>
-                        
+
                         <td>
-                          <button class="edit-btn"> Edit +</button> 
+                          <button class="edit-btn"> Edit +</button>
                           <button class="delete-btn">Delete</button>
                         </td>
-                        
+
                     </tr>
                     <tr>
                         <td>Attending Class</td>
@@ -120,12 +143,12 @@
                         <td>Educational</td>
                         <td>Completed</td>
                         <td><input type="checkbox"></td>
-                        
+
                         <td>
-                          <button  class="edit-btn"> Edit +</button> 
+                          <button class="edit-btn"> Edit +</button>
                           <button class="delete-btn">Delete</button>
                         </td>
-                        
+
                     </tr>
                     <tr>
                         <td>Morning Exercise</td>
@@ -135,12 +158,12 @@
                         <td>Health</td>
                         <td>Pending</td>
                         <td><input type="checkbox"></td>
-                        
+
                         <td>
-                          <button  class="edit-btn"> Edit +</button> 
+                          <button class="edit-btn"> Edit +</button>
                           <button class="delete-btn">Delete</button>
                         </td>
-                        
+
                     </tr>
                     <tr>
                         <td>Task-manager project</td>
@@ -150,12 +173,12 @@
                         <td>Work</td>
                         <td>completed</td>
                         <td><input type="checkbox"></td>
-                        
+
                         <td>
-                          <button  class="edit-btn"> Edit +</button> 
+                          <button class="edit-btn"> Edit +</button>
                           <button class="delete-btn">Delete</button>
                         </td>
-                        
+
                     </tr>
                 </tbody>
             </table>
@@ -230,9 +253,9 @@
                 Contact :
                 <a href="">eshetutsegaye124@gmail.com</a>
             </p>
-            
+
         </footer>
     </main>
-    
+
 </body>
 </html>
